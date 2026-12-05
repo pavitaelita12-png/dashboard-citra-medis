@@ -91,8 +91,8 @@ if menu != "About Me":
 # ---------- Halaman ----------
 if menu == "About Me":
     st.title("👤 About Me")
-    st.write("**Nama:** (isi nama kamu)")
-    st.write("**NIM:** (isi NIM kamu)")
+    st.write("**Nama:** Pavita Early Elita")
+    st.write("**NIM:** 24111500002")
     st.write("**Mata Kuliah:** Modalitas Citra Medis")
     st.write("**Topik:** A - Image Enhancement & Denoising")
     st.info("Dashboard ini memungkinkan pengguna mengunggah citra medis (X-Ray/CT/MRI), "
